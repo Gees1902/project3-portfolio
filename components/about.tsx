@@ -30,6 +30,16 @@ export function About() {
             understanding of how large organizations operate with hands-on projects across AWS,
             security automation, and infrastructure as code.
           </p>
+          <div>
+  <h3 className="text-xl font-semibold text-foreground">
+    Certifications
+  </h3>
+  <ul className="mt-4 space-y-3 border-t border-champagne/40 pt-4 text-muted-foreground">
+    <li>CompTIA Security+</li>
+    <li>ISC2 Certified in Cybersecurity (CC)</li>
+    <li>AWS Certified Cloud Practitioner</li>
+  </ul>
+</div>
           <dl className="grid gap-8 sm:grid-cols-3">
             {focus.map((item) => (
               <div key={item.title} className="flex flex-col gap-2 border-t border-champagne/40 pt-4">
